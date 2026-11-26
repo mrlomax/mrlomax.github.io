@@ -9,7 +9,7 @@ This site is run by Matt Lomax. Contact me through [LinkedIn](https://www.linked
 
 I use [Umami](https://umami.is/) to count visits so I can see which posts are useful and improve the site. It records the page visited, the referring site, campaign tags in the link, browser, device type and country. It does not use cookies, does not track you across other sites and is not used for advertising or profiling.
 
-I also record how far readers get through a post (which section headings they reach, and whether they reach the end), and clicks on the LinkedIn and GitHub links.
+I also record how far readers get through a post (which section headings they reach, and whether they reach the end), and clicks on the links to my LinkedIn, GitHub, X and Threads profiles.
 
 - **Provider:** Umami Software, Inc., data stored in its EU region ([privacy policy](https://umami.is/privacy))
 - **Purpose:** statistics to improve this site

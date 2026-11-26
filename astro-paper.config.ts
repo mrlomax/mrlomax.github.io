@@ -28,6 +28,8 @@ export default defineAstroPaperConfig({
   socials: [
     { name: "linkedin", url: "https://www.linkedin.com/in/lomaxmatthew/" },
     { name: "github", url: "https://github.com/mrlomax" },
+    { name: "x", url: "https://x.com/MattyLomax" },
+    { name: "threads", url: "https://www.threads.com/@mrmrlomax" },
   ],
   shareLinks: [
     { name: "x", url: "https://x.com/intent/post?url=" },
