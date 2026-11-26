@@ -7,6 +7,8 @@ This site is run by Matt Lomax. Contact me through [LinkedIn](https://www.linked
 
 ## What is measured
 
+**Analytics is not switched on yet. Nothing is currently measured.** When it is, this is how it will work.
+
 I use [Umami](https://umami.is/) to count visits so I can see which posts are useful and improve the site. It records the page visited, the referring site, campaign tags in the link, browser, device type and country. It does not use cookies, does not track you across other sites and is not used for advertising or profiling.
 
 I also record one event when a reader reaches the end of a post, and clicks on the subscribe and LinkedIn links.
