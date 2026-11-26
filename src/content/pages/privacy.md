@@ -11,7 +11,7 @@ I use [Umami](https://umami.is/) to count visits so I can see which posts are us
 
 I also record how far readers get through a post (which section headings they reach, and whether they reach the end), and clicks on the LinkedIn and GitHub links.
 
-- **Provider:** Umami Software, Inc. ([privacy policy](https://umami.is/privacy))
+- **Provider:** Umami Software, Inc., data stored in its EU region ([privacy policy](https://umami.is/privacy))
 - **Purpose:** statistics to improve this site
 - **Lawful basis:** legitimate interests, under the analytics exception in the Privacy and Electronic Communications Regulations as amended by the Data (Use and Access) Act 2025
 - **Retention:** up to 6 months
