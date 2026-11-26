@@ -657,16 +657,29 @@ const ogImage = ogImageUrl
 </script>
 
 <script is:inline>
-  // Read-through: one Umami event when the end of the post scrolls into view
+  // Reading analytics (Umami): one event per section heading reached, plus read-through at the end
   document.addEventListener("astro:page-load", () => {
     const end = document.getElementById("post-end");
     if (!end || !("IntersectionObserver" in window)) return;
-    const io = new IntersectionObserver(([e]) => {
-      if (e.isIntersecting && window.umami) {
-        window.umami.track("read-through", { slug: location.pathname });
-        io.disconnect();
+    const slug = location.pathname;
+    const track = (name, data) => window.umami && window.umami.track(name, data);
+    const headings = Array.from(document.querySelectorAll("article h2"));
+    const io = new IntersectionObserver(entries => {
+      for (const e of entries) {
+        if (!e.isIntersecting) continue;
+        if (e.target === end) {
+          track("read-through", { slug });
+        } else {
+          const i = headings.indexOf(e.target) + 1;
+          track("section-reached", {
+            slug,
+            section: `${String(i).padStart(2, "0")} ${e.target.textContent.trim()}`.slice(0, 100),
+          });
+        }
+        io.unobserve(e.target);
       }
     });
+    headings.forEach(h => io.observe(h));
     io.observe(end);
   });
 </script>
