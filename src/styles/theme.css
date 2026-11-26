@@ -7,28 +7,28 @@
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-border: var(--border);
-  --font-app: var(--font-google-sans-code);
+  --font-app: var(--font-jetbrains-mono);
 }
 
-/* Light theme values */
+/* Light theme: Dayfox (EdenEast/nightfox.nvim) */
 :root,
 [data-theme="light"] {
-  --background: #fdfdfd;
-  --foreground: #282728;
-  --accent: #006cac;
-  --accent-foreground: #ffffff;
-  --muted: #e6e6e6;
-  --muted-foreground: #6b7280;
-  --border: #ece9e9;
+  --background: #f6f2ee;
+  --foreground: #3d2b5a;
+  --accent: #2848a9;
+  --accent-foreground: #f6f2ee;
+  --muted: #e4dcd4;
+  --muted-foreground: #643f61;
+  --border: #d3c7bb;
 }
 
-/* Dark theme values */
+/* Dark theme: Nightfox, matching the Claude terminal profile */
 [data-theme="dark"] {
-  --background: #212737;
-  --foreground: #eaedf3;
-  --accent: #ff6b01;
-  --accent-foreground: #ffffff;
-  --muted: #343f60;
-  --muted-foreground: #afb9ca;
-  --border: #ab4b08;
+  --background: #192330;
+  --foreground: #cdcecf;
+  --accent: #719cd6;
+  --accent-foreground: #192330;
+  --muted: #29394f;
+  --muted-foreground: #aeafb0;
+  --border: #2b3b51;
 }
