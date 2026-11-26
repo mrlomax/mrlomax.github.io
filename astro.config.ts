@@ -72,7 +72,7 @@ export default defineConfig({
       cssVariable: "--font-jetbrains-mono",
       provider: fontProviders.google(),
       fallbacks: ["monospace"],
-      weights: [400, 700],
+      weights: [300, 400, 500, 600, 700],
       styles: ["normal", "italic"],
       formats: ["woff", "ttf"],
     },
